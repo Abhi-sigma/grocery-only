@@ -1,0 +1,41 @@
+{
+  "name": "grocery-api",
+  "version": "1.0.0",
+  "description": "Grocery Delivery API - Clean, focused backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:test": "cross-env NODE_ENV=test nodemon server.js",
+    "dev": "nodemon server.js",
+    "migrate": "knex migrate:latest",
+    "migrate:dev": "cross-env NODE_ENV=development knex migrate:latest",
+    "migrate:test": "cross-env NODE_ENV=test knex migrate:latest",
+    "migrate:prod": "cross-env NODE_ENV=production knex migrate:latest",
+    "migrate:rollback": "knex migrate:rollback",
+    "migrate:rollback:dev": "cross-env NODE_ENV=development knex migrate:rollback",
+    "migrate:rollback:test": "cross-env NODE_ENV=test knex migrate:rollback",
+    "seed": "knex seed:run",
+    "seed:dev": "cross-env NODE_ENV=development knex seed:run",
+    "seed:test": "cross-env NODE_ENV=test knex seed:run"
+  },
+  "keywords": [
+    "grocery",
+    "delivery",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.3.1",
+    "firebase-admin": "^12.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "knex": "^3.0.1",
+    "pg": "^8.11.3",
+    "stripe": "^14.5.0"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "nodemon": "^3.0.1"
+  }
+}
